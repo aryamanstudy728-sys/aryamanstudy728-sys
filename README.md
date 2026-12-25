@@ -99,29 +99,22 @@ const aryaman = {
 
 ### GitHub Analytics & Activity
 
-<!-- Contribution Activity Graph -->
+<!-- Live GitHub Metric Badges (Dark Mode) -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aryamanstudy728-sys&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
+  <img src="https://img.shields.io/github/followers/aryamanstudy728-sys?style=for-the-badge&logo=github&color=70a5fd&labelColor=1a1b27" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/aryamanstudy728-sys?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&color=bb9af7&labelColor=1a1b27" alt="Total Stars" />
+  <img src="https://img.shields.io/badge/Public%20Repos-Active-7dcfff?style=for-the-badge&logo=git&labelColor=1a1b27" alt="Repos" />
 </p>
 
-<!-- Stats & Top Languages Side-by-Side -->
+<!-- Contribution Heatmap -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aryamanstudy728-sys&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryamanstudy728-sys&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://ghchart.rshah.org/70a5fd/aryamanstudy728-sys" alt="Contribution Chart" width="90%" />
 </p>
 
-<!-- Streak Stats -->
+<!-- Streak Stats (Permanent Dark Mode) -->
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=aryamanstudy728-sys&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
-<!-- Trophies -->
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=aryamanstudy728-sys&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-  </a>
-</p>
-
 ---
 
 ### Random Dev Quote
