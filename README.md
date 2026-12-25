@@ -50,14 +50,26 @@ const aryaman = {
 
 ### Pinned Repositories
 
-<p align="center">
-  <a href="https://github.com/aryamanstudy728-sys/T.E.M.P.O">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aryamanstudy728-sys&repo=T.E.M.P.O&theme=tokyonight&hide_border=true" alt="T.E.M.P.O" />
-  </a>
-  <a href="https://github.com/aryamanstudy728-sys/zero-phishing-ai">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aryamanstudy728-sys&repo=zero-phishing-ai&theme=tokyonight&hide_border=true" alt="Zero Phishing AI" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center"><a href="https://github.com/aryamanstudy728-sys/T.E.M.P.O">🔭 T.E.M.P.O</a></h4>
+      <p align="center">Current flagship build</p>
+      <p align="center">
+        <img src="https://img.shields.io/github/stars/aryamanstudy728-sys/T.E.M.P.O?style=for-the-badge&color=70a5fd&labelColor=1a1b27" alt="Stars" />
+        <img src="https://img.shields.io/github/languages/top/aryamanstudy728-sys/T.E.M.P.O?style=for-the-badge&color=bb9af7&labelColor=1a1b27" alt="Top Language" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center"><a href="https://github.com/aryamanstudy728-sys/zero-phishing-ai">🛡️ Zero Phishing AI</a></h4>
+      <p align="center">AI phishing & email threat detection prototype + Chrome extension</p>
+      <p align="center">
+        <img src="https://img.shields.io/github/stars/aryamanstudy728-sys/zero-phishing-ai?style=for-the-badge&color=70a5fd&labelColor=1a1b27" alt="Stars" />
+        <img src="https://img.shields.io/github/languages/top/aryamanstudy728-sys/zero-phishing-ai?style=for-the-badge&color=bb9af7&labelColor=1a1b27" alt="Top Language" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ### Active Projects & Initiatives
 
