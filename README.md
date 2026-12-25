@@ -26,10 +26,11 @@
 
 ---
 
-### `~/aryaman.config.ts`
+### ⚡ `aryaman.config.ts`
 
 ```ts
-const aryaman = {
+export default {
+  name: "Aryaman Sharma",
   education: "B.Tech CSE @ Manipal University Jaipur",
   focus: ["AI Products", "Open Source", "Full-Stack Prototyping", "System Design"],
   communities: [
@@ -40,10 +41,10 @@ const aryaman = {
   ],
   programs: ["SWoC '26", "WOCS '26"],
   currentlyBuilding: "T.E.M.P.O",
-  openSourceFocus: "JSON Schema Spec",
+  contributingTo: "ARIA Personal Safety",
   seekingCollaboratorsFor: "Zero Phishing AI",
   contact: "aryamanstudy728@gmail.com",
-};
+} as const;
 ```
 
 ---
@@ -76,10 +77,9 @@ const aryaman = {
 | Status | Project / Org | What It Is |
 | :--- | :--- | :--- |
 | 🔭 **Building** | [**T.E.M.P.O**](https://github.com/aryamanstudy728-sys/T.E.M.P.O) | Current flagship build |
+| 👯 **Contributing** | [**ARIA Personal Safety**](https://github.com/aryamanstudy728-sys/aria-personal-safety) | Women's safety platform *(AIC-MUJ Pre-Incubated)* — Frontend UI/UX & Operations |
 | 🤝 **Seeking Help** | [**Zero Phishing AI**](https://github.com/aryamanstudy728-sys/zero-phishing-ai) | AI phishing & email threat detection prototype + Chrome extension |
-| 👯 **Collaborating** | [**JSON Schema**](https://github.com/json-schema-org/json-schema-spec) | Open-source specification contributions |
-| 🚀 **Startup** | **ARIA** *(AIC-MUJ Pre-Incubated)* | Women's safety platform — Frontend UI/UX & Operations |
-| 🧠 **AI / Hackathon** | **Intelligent Food Packaging AI** | ML recommendation prototype (IIC 3.0 Round 1 Cleared) |
+| 🧠 **AI / Hackathon** | **AI For GOOD** | T.EM.P.O (TOP 30 FINALIST) |
 
 ---
 
