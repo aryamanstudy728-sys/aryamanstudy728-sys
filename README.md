@@ -6,7 +6,7 @@
 <!-- Animated Typing Subheader -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Open-Source+Contributor+(SWoC+'26+%E2%80%A2+WOCS+'26);Google+Student+Ambassador+(%23TeamGemini);B.Tech+CSE+%40+Manipal+University+Jaipur;Building+T.E.M.P.O%2C+Zero+Phishing+AI+%26+ARIA;Aspiring+AI+Product+Manager+%7C+GSoC+'27+Hopeful" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Open-Source+Contributor+(OpenWISP+%E2%80%A2+SWoC+'26+%E2%80%A2+WOCS+'26);Google+Student+Ambassador+(%23TeamGemini);B.Tech+CSE+%40+Manipal+University+Jaipur;Building+T.E.M.P.O%2C+Zero+Phishing+AI+%26+ARIA;Aspiring+AI+Product+Manager+%7C+GSoC+'27+Hopeful" alt="Typing SVG" />
   </a>
 </p>
 
@@ -41,7 +41,7 @@ export default {
   ],
   programs: ["SWoC '26", "WOCS '26"],
   currentlyBuilding: "T.E.M.P.O",
-  contributingTo: "ARIA Personal Safety",
+  contributingTo: ["OpenWISP", "ARIA Personal Safety"],
   seekingCollaboratorsFor: "Zero Phishing AI",
   contact: "aryamanstudy728@gmail.com",
 } as const;
@@ -77,9 +77,10 @@ export default {
 | Status | Project / Org | What It Is |
 | :--- | :--- | :--- |
 | 🔭 **Building** | [**T.E.M.P.O**](https://github.com/aryamanstudy728-sys/T.E.M.P.O) | Current flagship build |
+| 🌐 **Contributing** | [**OpenWISP**](https://github.com/openwisp) | Open-source network management system *(Python / Django)* |
 | 👯 **Contributing** | [**ARIA Personal Safety**](https://github.com/aryamanstudy728-sys/aria-personal-safety) | Women's safety platform *(AIC-MUJ Pre-Incubated)* — Frontend UI/UX & Operations |
 | 🤝 **Seeking Help** | [**Zero Phishing AI**](https://github.com/aryamanstudy728-sys/zero-phishing-ai) | AI phishing & email threat detection prototype + Chrome extension |
-| 🧠 **AI / Hackathon** | **AI For GOOD** | T.EM.P.O (TOP 30 FINALIST) |
+| 🧠 **AI / Hackathon** | **AI For GOOD** | T.E.M.P.O (TOP 30 FINALIST) |
 
 ---
 
@@ -115,6 +116,7 @@ export default {
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=aryamanstudy728-sys&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
+
 ---
 
 ### Random Dev Quote
